@@ -1,0 +1,3 @@
+Zeus Holding is a feature that is designed to help Zeuses be able to keep as much control as possible. It allows for the Zeus to be able to transfer AI back to their local client for greater control and minimal command delay. Which can occur from the server needing to transfer orders from the zeus to the HC first.
+
+The default key for this system is `Shift + [` and may be changed under the addons section in controls. To use it, the Zeus simply needs to select the groups he wishes to transfer and press the hold key. The system will then report the number of groups able to be transferred. **_A Zeus cannot hold groups already held by another Zeus._**
