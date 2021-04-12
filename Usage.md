@@ -6,6 +6,6 @@ This mod is designed for use with Zeus and includes some features such as [Zeus 
 **This mod will only offload to a HC a this time. It is not designed to offload to a server**
 
 ## Setup
-To Utilize **ZHC** in a mission. All that is required is for the mission to have Headless Client entities placed and set as playable. The Headless Clients will join these automatically upon connecting. These slots do not require a name. If the mission maker wishes to give them a name, they may and it will show up on map and debug.
+To utilize **ZHC** in a mission. All that is required is for the mission to have Headless Client entities placed and set as playable. The Headless Clients will join these automatically upon connecting. These slots do not require a name. If the mission maker wishes to give them a name, they may and it will show up on map and debug.
 
 For setting up a Headless Client on the server end, you may refer to the [Arma 3 Wiki](https://community.bistudio.com/wiki/Arma_3:_Headless_Client#Server) and [Monsoon's Headless Client Guide](https://forums.bohemia.net/forums/topic/178434-arma3-headless-client-guide/)
