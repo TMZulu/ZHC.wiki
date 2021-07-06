@@ -4,5 +4,5 @@ This is still a Work in Progress. Please come back later if you do not see what 
 # Index
 * [Emergency Offload](https://github.com/TMZulu/ZHC/wiki/Emergency-Offload)
 * [Timing Setting and Information](https://github.com/TMZulu/ZHC/wiki/Timing-Settings-and-Information)
-* [Usage](https://github.com/TMZulu/ZHC/wiki/Usage)
+* [Usage and Setup](https://github.com/TMZulu/ZHC/wiki/Usage-and-Setup)
 * [Zeus Holding](https://github.com/TMZulu/ZHC/wiki/Zeus-Holding)
